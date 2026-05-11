@@ -1,0 +1,13 @@
+{
+  "episodes": 500,
+  "test_size": 300,
+  "validation_size": 100,
+  "n_items": 25,
+  "train_distribution": "trap",
+  "seed": 42,
+  "training_seconds": 17.90119375800009,
+  "best_episode": 500,
+  "best_validation_dqn_ratio": 0.994911877449058,
+  "best_validation_greedy_ratio": 0.9026042437779429,
+  "best_validation_win_rate_vs_greedy": 0.96
+}

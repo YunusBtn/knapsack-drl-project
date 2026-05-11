@@ -74,6 +74,3 @@ Overleaf kullanacaksanız `latex/` klasörünün tamamını yükleyin. Sadece `m
 
 500 eğitim bölümü ve her test dağılımı için 300 görülmemiş örnekle elde edilen sonuçlarda DQN, greedy-tuzak veri setinde optimumun yaklaşık 0.992'sine ulaşmış ve greedy yöntemini örneklerin yaklaşık yüzde 94'ünde geçmiştir. Rastgele ve korelasyonlu veri setlerinde ise greedy yöntem daha yüksek ortalama oran üretmiştir. Bu nedenle raporda sonuç, "DQN belirli dağılımlarda greedy'yi geçebilir, ancak genel amaçlı optimum garantisi vermez" şeklinde yorumlanmıştır.
 
-## Kişiselleştirme
-
-Teslim etmeden önce `latex/main.tex` içindeki `Öğrenci Adı Soyadı` ve `Öğrenci No: 000000000` alanlarını kendi bilgilerinizle değiştirin. GitHub bağlantısını eklemek isterseniz giriş veya deneysel kurulum bölümüne kısa bir dipnot ekleyebilirsiniz.
